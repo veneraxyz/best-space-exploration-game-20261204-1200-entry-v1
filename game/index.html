@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Frontier — Chart the Veridian Reach</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04070f;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+  h1 {
+    color: #bfe9ff;
+    font-size: 15px;
+    letter-spacing: 0.22em;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+  }
+  h1 span { color: #ffb347; }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid rgba(120, 190, 255, 0.35);
+    border-radius: 6px;
+    background: #04070f;
+    cursor: crosshair;
+  }
+  p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+    margin: 8px 0 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>STARFALL FRONTIER <span>· CHART THE VERIDIAN REACH</span></h1>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p>W / ↑ thrust &nbsp;·&nbsp; A D / ← → turn &nbsp;·&nbsp; S brake &nbsp;·&nbsp; X cancel course &nbsp;·&nbsp; E scan &nbsp;·&nbsp; F mine &nbsp;·&nbsp; M star chart &nbsp;·&nbsp; click a planet to fly there &nbsp;·&nbsp; dock at Port Meridian to refuel and sell ore</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
